@@ -15,3 +15,8 @@ Welcome to the 18xx wiki!
 18SJ - dark
 ![image](https://user-images.githubusercontent.com/5263073/190324275-69760530-2d3d-4e12-b34f-250d121859e2.png)
 ![image](https://user-images.githubusercontent.com/5263073/190324480-638cf4d1-9a4a-4f25-9c2b-7abfaeaf14d8.png)
+
+Wacky color test
+![image](https://user-images.githubusercontent.com/5263073/190452002-d3de3b56-e5a3-4db4-8302-f84b490d1865.png)
+![image](https://user-images.githubusercontent.com/5263073/190452108-292e0ace-4131-4a6e-9039-d6e9059dee52.png)
+
