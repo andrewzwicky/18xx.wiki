@@ -4,7 +4,8 @@
 
 
 ![image](https://user-images.githubusercontent.com/5263073/191579347-d5d8b5b2-89fd-45fc-b183-37ae015077de.png)
-![image](https://user-images.githubusercontent.com/5263073/191583637-eb5c69e4-38b7-4e4d-a68b-b4ae50c13013.png)
+![image](https://user-images.githubusercontent.com/5263073/191584809-eccf8aea-ea7f-4b13-8308-45e9f03b2b4a.png)
+
 
 
 Reference from Rules:
@@ -16,5 +17,6 @@ Map View:
 
 ![image](https://user-images.githubusercontent.com/5263073/191581933-4d14f36a-0ef6-4e57-8c3a-f6c56be56402.png)
 
-![image](https://user-images.githubusercontent.com/5263073/191583743-935ff4c9-ebb8-44b7-a823-1d52f3973ad7.png)
+![image](https://user-images.githubusercontent.com/5263073/191584902-555473c1-7de4-4f77-82f9-fc202274ce09.png)
+
 
